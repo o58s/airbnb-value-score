@@ -1,10 +1,5 @@
 # Airbnb Value Score: Finding Overpriced Listings and Hidden Gems in San Diego
 
-Final project for **Topics in Computer Science I (Introduction to Machine Learning)**, University of Sharjah.
-Instructor: Dr. Bouziane Brik.
-
-Authors: Fahad Mohammed (U23100370), Andreh Tabbah (U23106469)
-
 ## Overview
 
 A high Airbnb price does not show whether a listing is good value. This project predicts what each San Diego listing *should* cost from what it is (size, room type, amenities, location), compares that with the real price, combines the gap with review quality (star rating and VADER sentiment of the review text), and labels every listing as **Overpriced**, **Fair** or **Hidden gem**.
@@ -27,8 +22,7 @@ Models compared: Linear Regression, Decision Tree and Random Forest for price; L
 - Source: [Inside Airbnb](https://insideairbnb.com), San Diego, California, snapshot scraped on 21-23 September 2026.
 - `listings.csv`: one row per listing.
 - `reviews.csv`: 977,802 guest reviews, of which 875,339 are English and scored with VADER.
-- Please credit Inside Airbnb and follow the license terms on its data page.
-
+- 
 ## Repository structure
 
 ```
@@ -66,12 +60,8 @@ airbnb-value-score/
 
 The notebooks were written for **Google Colab** with the project stored in Google Drive:
 
-```python
-base = '/content/drive/MyDrive/airbnb-value-score/data'
-project = '/content/drive/MyDrive/airbnb-value-score'
-```
 
-1. Put the repository folder in your Google Drive as `airbnb-value-score` (or change `base` and `project` at the top of each notebook to a local path).
+1. Put the repository folder in your Google Drive as `airbnb-value-score` .
 2. Place `listings.csv` and `reviews.csv` from Inside Airbnb in `data/raw/`.
 3. Run the notebooks in this order: `load_and_clean`, `eda`, `clustering`, `sentiment_analysis`, `price_model`, `value_score`. Each notebook saves the file the next one needs.
 4. To run locally, install the requirements first:
