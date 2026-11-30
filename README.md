@@ -22,7 +22,7 @@ Models compared: Linear Regression, Decision Tree and Random Forest for price; L
 - Source: [Inside Airbnb](https://insideairbnb.com), San Diego, California, snapshot scraped on 21-23 September 2026.
 - `listings.csv`: one row per listing.
 - `reviews.csv`: 977,802 guest reviews, of which 875,339 are English and scored with VADER.
-- 
+
 ## Repository structure
 
 ```
@@ -52,8 +52,7 @@ airbnb-value-score/
 │   ├── model_results.csv                price model comparison
 │   ├── classification_results.csv       label classifier comparison
 │   └── figures/                         EDA plots, feature importance, confusion matrix
-└── report/
-    └── report.pdf                       final report
+
 ```
 
 ## How to run
